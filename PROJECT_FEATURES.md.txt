@@ -3,3 +3,10 @@
 Login System
 Food Menu
 Order System
+
+## T-14: Login System
+
+Login form created.
+Email field added.
+Password field added.
+Validation completed.
